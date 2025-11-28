@@ -1,0 +1,128 @@
+/* 
+ * DIGIVAULT - Responsive Media Queries
+ */
+
+/* Tablet and below (900px) */
+@media (max-width: 900px) {
+  .sidebar {
+    width: 100%;
+    transform: translateX(-100%);
+  }
+  
+  .sidebar.active {
+    transform: translateX(0);
+  }
+  
+  .main-content {
+    margin-left: 0;
+  }
+  
+  .sidebar.collapsed ~ .main-content {
+    margin-left: 0;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile landscape and below (640px) */
+@media (max-width: 640px) {
+  .topbar {
+    height: 60px;
+    padding: 0 var(--spacing-md);
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+  
+  .content-wrapper {
+    padding: var(--spacing-md);
+  }
+  
+  .dashboard-card {
+    padding: var(--spacing-md);
+  }
+  
+  .icon-btn {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .icon-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .wallets-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small mobile (420px) */
+@media (max-width: 420px) {
+  .topbar {
+    height: 60px;
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .page-title {
+    font-size: var(--type-scale-4);
+  }
+  
+  .card-visual {
+    min-height: 180px;
+  }
+  
+  .add-btn {
+    width: 56px;
+    height: 56px;
+    right: var(--spacing-lg);
+    bottom: var(--spacing-lg);
+  }
+  
+  .modal-content {
+    max-width: 95vw;
+  }
+  
+  .modal-header,
+  .modal-body,
+  .modal-actions {
+    padding: var(--spacing-md);
+  }
+}
+
+/* Large screens (1200px+) */
+@media (min-width: 1200px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Extra large screens (1600px+) */
+@media (min-width: 1600px) {
+  .content-wrapper {
+    padding: var(--spacing-xxl);
+  }
+}
+
+/* Print styles */
+@media print {
+  .sidebar,
+  .topbar,
+  .add-btn,
+  .modal,
+  .toast-container {
+    display: none !important;
+  }
+  
+  .main-content {
+    margin-left: 0 !important;
+  }
+}

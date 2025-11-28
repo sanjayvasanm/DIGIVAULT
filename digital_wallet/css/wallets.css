@@ -1,0 +1,148 @@
+/* 
+ * DIGIVAULT - Wallets & Cards
+ */
+
+.wallets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.wallet-card {
+  background: var(--gradient-card-dark);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(120, 89, 100, 0.2);
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
+  transition: all var(--transition-normal);
+  cursor: pointer;
+}
+
+[data-theme="light"] .wallet-card {
+  background: var(--gradient-card-light);
+  border-color: rgba(93, 53, 67, 0.15);
+}
+
+.wallet-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.wallet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.wallet-currency {
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--gradient-accent);
+  color: var(--color-light);
+  font-size: var(--type-scale-6);
+  font-weight: 600;
+}
+
+.wallet-balance {
+  font-size: var(--type-scale-1);
+  font-weight: 700;
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: var(--spacing-sm);
+}
+
+.wallet-name {
+  font-size: var(--type-scale-4);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.wallet-address {
+  font-size: var(--type-scale-6);
+  color: var(--text-muted);
+  font-family: monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Card Visual */
+.card-visual {
+  aspect-ratio: 16 / 9;
+  min-height: 200px;
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.card-type {
+  font-size: var(--type-scale-6);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.card-chip {
+  width: 50px;
+  height: 40px;
+  margin: var(--spacing-md) 0;
+}
+
+.card-number {
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  letter-spacing: 0.1em;
+  font-family: monospace;
+}
+
+.card-footer {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.card-holder,
+.card-expiry {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-label {
+  font-size: var(--type-scale-6);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+
+.card-holder {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cards-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+}
+
+.cards-count {
+  font-size: var(--type-scale-5);
+  color: var(--text-muted);
+}
+
+@media (min-width: 640px) {
+  .card-visual {
+    min-height: 240px;
+  }
+}

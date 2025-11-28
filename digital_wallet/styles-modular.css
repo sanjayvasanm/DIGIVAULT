@@ -1,0 +1,29 @@
+/* 
+ * DIGIVAULT - Main Stylesheet
+ * Modular CSS Architecture
+ * 
+ * Total: ~1200 lines split into 12 organized files
+ * Each file has a single responsibility
+ */
+
+/* Core */
+@import './css/variables.css';
+@import './css/reset.css';
+@import './css/animations.css';
+
+/* Layout */
+@import './css/sidebar.css';
+@import './css/topbar.css';
+
+/* Components */
+@import './css/dashboard.css';
+@import './css/wallets.css';
+@import './css/transactions.css';
+@import './css/forms.css';
+@import './css/modals.css';
+
+/* Screens */
+@import './css/welcome.css';
+
+/* Responsive */
+@import './css/responsive.css';

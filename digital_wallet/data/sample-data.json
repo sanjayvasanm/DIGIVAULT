@@ -1,0 +1,365 @@
+{
+  "wallets": [
+    {
+      "id": "wallet_001",
+      "name": "Primary Wallet",
+      "currency": "USD",
+      "balance": 5234.50,
+      "address": "0x1234567890abcdef1234567890abcdef12345678",
+      "createdAt": "2024-01-15T10:30:00Z",
+      "transactions": [
+        {
+          "id": "tx_001",
+          "type": "receive",
+          "amount": 500.00,
+          "description": "Payment from Alice Johnson",
+          "date": "2024-11-25T14:30:00Z",
+          "status": "completed"
+        },
+        {
+          "id": "tx_002",
+          "type": "send",
+          "amount": 150.00,
+          "description": "Payment to Bob Smith",
+          "date": "2024-11-24T09:15:00Z",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "wallet_002",
+      "name": "Savings",
+      "currency": "EUR",
+      "balance": 3125.75,
+      "address": "0xabcdef1234567890abcdef1234567890abcdef12",
+      "createdAt": "2024-02-20T15:45:00Z",
+      "transactions": [
+        {
+          "id": "tx_003",
+          "type": "topup",
+          "amount": 1000.00,
+          "description": "Monthly savings deposit",
+          "date": "2024-11-23T08:00:00Z",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "wallet_003",
+      "name": "Investment",
+      "currency": "GBP",
+      "balance": 8940.25,
+      "address": "0x567890abcdef1234567890abcdef1234567890ab",
+      "createdAt": "2024-03-10T11:20:00Z",
+      "transactions": []
+    }
+  ],
+  "cards": [
+    {
+      "id": "card_001",
+      "type": "debit",
+      "number": "**** **** **** 4532",
+      "holder": "JOHN DOE",
+      "expiry": "12/26",
+      "bank": "Chase",
+      "balance": 2150.00,
+      "status": "active",
+      "createdAt": "2024-01-20T10:00:00Z"
+    },
+    {
+      "id": "card_002",
+      "type": "credit",
+      "number": "**** **** **** 8901",
+      "holder": "JOHN DOE",
+      "expiry": "08/27",
+      "bank": "American Express",
+      "balance": 5000.00,
+      "limit": 10000.00,
+      "status": "active",
+      "createdAt": "2024-02-15T14:30:00Z"
+    },
+    {
+      "id": "card_003",
+      "type": "debit",
+      "number": "**** **** **** 2345",
+      "holder": "JOHN DOE",
+      "expiry": "03/28",
+      "bank": "Bank of America",
+      "balance": 1500.00,
+      "status": "active",
+      "createdAt": "2024-03-05T09:15:00Z"
+    },
+    {
+      "id": "card_004",
+      "type": "credit",
+      "number": "**** **** **** 6789",
+      "holder": "JOHN DOE",
+      "expiry": "11/25",
+      "bank": "Citi",
+      "balance": 3500.00,
+      "limit": 7500.00,
+      "status": "active",
+      "createdAt": "2024-04-10T16:45:00Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx_001",
+      "walletId": "wallet_001",
+      "type": "receive",
+      "amount": 500.00,
+      "description": "Payment from Alice Johnson",
+      "from": "Alice Johnson",
+      "to": "Primary Wallet",
+      "date": "2024-11-25T14:30:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_002",
+      "walletId": "wallet_001",
+      "type": "send",
+      "amount": 150.00,
+      "description": "Payment to Bob Smith",
+      "from": "Primary Wallet",
+      "to": "Bob Smith",
+      "date": "2024-11-24T09:15:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_003",
+      "walletId": "wallet_002",
+      "type": "topup",
+      "amount": 1000.00,
+      "description": "Monthly savings deposit",
+      "from": "Bank Transfer",
+      "to": "Savings",
+      "date": "2024-11-23T08:00:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_004",
+      "walletId": "wallet_001",
+      "type": "send",
+      "amount": 75.50,
+      "description": "Coffee with team",
+      "from": "Primary Wallet",
+      "to": "Carol Davis",
+      "date": "2024-11-22T12:45:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_005",
+      "walletId": "wallet_003",
+      "type": "receive",
+      "amount": 2500.00,
+      "description": "Dividend payment",
+      "from": "Investment Platform",
+      "to": "Investment",
+      "date": "2024-11-21T10:00:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_006",
+      "walletId": "wallet_001",
+      "type": "send",
+      "amount": 200.00,
+      "description": "Utility bill payment",
+      "from": "Primary Wallet",
+      "to": "Electric Company",
+      "date": "2024-11-20T16:30:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_007",
+      "walletId": "wallet_002",
+      "type": "receive",
+      "amount": 450.00,
+      "description": "Freelance project",
+      "from": "Client Corp",
+      "to": "Savings",
+      "date": "2024-11-19T11:20:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_008",
+      "walletId": "wallet_001",
+      "type": "topup",
+      "amount": 1000.00,
+      "description": "Salary deposit",
+      "from": "Employer",
+      "to": "Primary Wallet",
+      "date": "2024-11-18T09:00:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_009",
+      "walletId": "wallet_003",
+      "type": "send",
+      "amount": 500.00,
+      "description": "Stock purchase",
+      "from": "Investment",
+      "to": "Trading Platform",
+      "date": "2024-11-17T14:15:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_010",
+      "walletId": "wallet_001",
+      "type": "receive",
+      "amount": 325.00,
+      "description": "Refund",
+      "from": "Online Store",
+      "to": "Primary Wallet",
+      "date": "2024-11-16T13:45:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_011",
+      "walletId": "wallet_002",
+      "type": "send",
+      "amount": 120.00,
+      "description": "Subscription renewal",
+      "from": "Savings",
+      "to": "Software Service",
+      "date": "2024-11-15T10:30:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_012",
+      "walletId": "wallet_001",
+      "type": "send",
+      "amount": 85.00,
+      "description": "Restaurant dinner",
+      "from": "Primary Wallet",
+      "to": "Dave Wilson",
+      "date": "2024-11-14T19:00:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_013",
+      "walletId": "wallet_003",
+      "type": "topup",
+      "amount": 3000.00,
+      "description": "Investment transfer",
+      "from": "Bank Account",
+      "to": "Investment",
+      "date": "2024-11-13T08:15:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_014",
+      "walletId": "wallet_001",
+      "type": "receive",
+      "amount": 650.00,
+      "description": "Consulting fee",
+      "from": "Business Client",
+      "to": "Primary Wallet",
+      "date": "2024-11-12T15:20:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_015",
+      "walletId": "wallet_002",
+      "type": "send",
+      "amount": 95.50,
+      "description": "Online shopping",
+      "from": "Savings",
+      "to": "E-commerce Site",
+      "date": "2024-11-11T11:00:00Z",
+      "status": "completed"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "contact_001",
+      "name": "Alice Johnson",
+      "address": "0x9876543210fedcba9876543210fedcba98765432",
+      "avatar": "AJ",
+      "favorite": true
+    },
+    {
+      "id": "contact_002",
+      "name": "Bob Smith",
+      "address": "0xfedcba9876543210fedcba9876543210fedcba98",
+      "avatar": "BS",
+      "favorite": true
+    },
+    {
+      "id": "contact_003",
+      "name": "Carol Davis",
+      "address": "0x3210fedcba9876543210fedcba9876543210fedc",
+      "avatar": "CD",
+      "favorite": false
+    },
+    {
+      "id": "contact_004",
+      "name": "Dave Wilson",
+      "address": "0xba9876543210fedcba9876543210fedcba987654",
+      "avatar": "DW",
+      "favorite": false
+    },
+    {
+      "id": "contact_005",
+      "name": "Eve Martinez",
+      "address": "0x543210fedcba9876543210fedcba9876543210fe",
+      "avatar": "EM",
+      "favorite": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_001",
+      "title": "Payment Received",
+      "message": "You received $500.00 from Alice Johnson",
+      "type": "success",
+      "read": false,
+      "timestamp": "2024-11-25T14:30:00Z"
+    },
+    {
+      "id": "notif_002",
+      "title": "Payment Sent",
+      "message": "You sent $150.00 to Bob Smith",
+      "type": "info",
+      "read": false,
+      "timestamp": "2024-11-24T09:15:00Z"
+    },
+    {
+      "id": "notif_003",
+      "title": "Security Alert",
+      "message": "Login from new device detected",
+      "type": "warning",
+      "read": false,
+      "timestamp": "2024-11-23T18:45:00Z"
+    }
+  ],
+  "balanceHistory": [
+    {
+      "date": "2024-11-19",
+      "balance": 15850.25
+    },
+    {
+      "date": "2024-11-20",
+      "balance": 16200.50
+    },
+    {
+      "date": "2024-11-21",
+      "balance": 16850.75
+    },
+    {
+      "date": "2024-11-22",
+      "balance": 17100.00
+    },
+    {
+      "date": "2024-11-23",
+      "balance": 17500.50
+    },
+    {
+      "date": "2024-11-24",
+      "balance": 17200.25
+    },
+    {
+      "date": "2024-11-25",
+      "balance": 17300.50
+    }
+  ]
+}

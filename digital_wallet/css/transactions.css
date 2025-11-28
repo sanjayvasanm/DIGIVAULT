@@ -1,0 +1,176 @@
+/* 
+ * DIGIVAULT - Transactions List
+ */
+
+/* Transaction Filters */
+.transactions-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background: var(--gradient-card-dark);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(120, 89, 100, 0.2);
+  border-radius: var(--radius-lg);
+}
+
+[data-theme="light"] .transactions-filters {
+  background: var(--gradient-card-light);
+  border-color: rgba(93, 53, 67, 0.15);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.filter-group label {
+  font-size: var(--type-scale-6);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Transaction List */
+.transaction-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.transaction-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  gap: var(--spacing-md);
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--radius-md);
+  background: var(--gradient-card-dark);
+  border: 1px solid rgba(120, 89, 100, 0.2);
+  transition: all var(--transition-fast);
+}
+
+[data-theme="light"] .transaction-item {
+  background: var(--gradient-card-light);
+  border-color: rgba(93, 53, 67, 0.15);
+}
+
+.transaction-item:hover {
+  background: var(--surface-hover);
+  transform: translateX(4px);
+}
+
+.transaction-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--gradient-hover);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.transaction-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.transaction-details {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.transaction-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.transaction-meta {
+  font-size: var(--type-scale-6);
+  color: var(--text-muted);
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.transaction-amount {
+  font-weight: 700;
+  font-size: var(--type-scale-4);
+  white-space: nowrap;
+}
+
+.transaction-amount.sent {
+  color: #ef4444;
+}
+
+.transaction-amount.received {
+  color: #10b981;
+}
+
+.transaction-status {
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+  font-size: var(--type-scale-6);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.transaction-status.completed {
+  background: rgba(16, 185, 129, 0.2);
+  color: #10b981;
+}
+
+.transaction-status.pending {
+  background: rgba(251, 191, 36, 0.2);
+  color: #fbbf24;
+}
+
+.transaction-status.failed {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+  font-size: var(--type-scale-6);
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.badge-sent {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+.badge-received {
+  background: rgba(16, 185, 129, 0.2);
+  color: #10b981;
+}
+
+.badge-topup {
+  background: rgba(99, 102, 241, 0.2);
+  color: #6366f1;
+}
+
+@media (max-width: 640px) {
+  .transaction-item {
+    grid-template-columns: auto 1fr;
+    gap: var(--spacing-sm);
+  }
+  
+  .transaction-amount {
+    grid-column: 2;
+    text-align: right;
+  }
+  
+  .transaction-status {
+    grid-column: 1 / -1;
+  }
+}
